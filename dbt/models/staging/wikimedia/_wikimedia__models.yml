@@ -1,0 +1,27 @@
+
+version: 2
+
+models:
+  - name: stg_wikimedia_pageviews
+    description: "Cleaned daily Wikimedia pageviews for tracked entertainment titles."
+
+    columns:
+      - name: page_id
+        data_tests:
+          - not_null
+
+      - name: title_slug
+        data_tests:
+          - not_null
+
+      - name: article_title
+        data_tests:
+          - not_null
+
+      - name: pageview_date
+        data_tests:
+          - not_null
+
+      - name: views
+        data_tests:
+          - not_null

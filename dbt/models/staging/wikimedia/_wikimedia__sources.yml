@@ -1,0 +1,10 @@
+
+version: 2
+
+sources:
+  - name: wikimedia
+    description: "Raw Wikimedia pageview data loaded into DuckDB."
+    schema: main
+    tables:
+      - name: raw_wikimedia_pageviews
+        description: "Daily pageviews for the tracked entertainment titles."

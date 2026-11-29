@@ -1,0 +1,66 @@
+
+{
+  "titles": [
+    {
+      "slug": "dune-part-three",
+      "name": "Dune: Part Three",
+      "category": "movie",
+      "metadata_provider": "tmdb",
+      "metadata_id": 1170608,
+      "wikipedia_title": "Dune: Part Three",
+      "wikipedia_page_id": 73705922,
+      "enabled": true
+    },
+    {
+      "slug": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "category": "movie",
+      "metadata_provider": "tmdb",
+      "metadata_id": 1003596,
+      "wikipedia_title": "Avengers: Doomsday",
+      "wikipedia_page_id": 66131620,
+      "enabled": true
+    },
+    {
+      "slug": "gta-vi",
+      "name": "Grand Theft Auto VI",
+      "category": "game",
+      "metadata_provider": "wikipedia",
+      "metadata_id": null,
+      "wikipedia_title": "Grand Theft Auto VI",
+      "wikipedia_page_id": 70042775,
+      "image_url": "https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png",
+      "enabled": true
+    },
+    {
+      "slug": "the-batman-part-two",
+      "name": "The Batman Part II",
+      "category": "movie",
+      "metadata_provider": "tmdb",
+      "metadata_id": 806704,
+      "wikipedia_title": "The Batman: Part II",
+      "wikipedia_page_id": 64521647,
+      "enabled": true
+    },
+    {
+      "slug": "avatar-fire-and-ash",
+      "name": "Avatar: Fire and Ash",
+      "category": "movie",
+      "metadata_provider": "tmdb",
+      "metadata_id": 83533,
+      "wikipedia_title": "Avatar: Fire and Ash",
+      "wikipedia_page_id": 27442998,
+      "enabled": true
+    },
+    {
+      "slug": "spider-man-beyond-spider-verse",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "category": "movie",
+      "metadata_provider": "tmdb",
+      "metadata_id": 911916,
+      "wikipedia_title": "Spider-Man: Beyond the Spider-Verse",
+      "wikipedia_page_id": 69021475,
+      "enabled": true
+    }
+  ]
+}

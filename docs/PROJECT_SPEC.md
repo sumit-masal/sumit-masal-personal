@@ -6,7 +6,7 @@
 **Project type:** Data Engineering + Analytics Engineering + AI-powered data product
 
 **Status:** In development  
-**Repository:** `sumit-masal-personal` (temporary repository name)
+**Repository:** `pop-culture-pulse`
 
 ---
 
